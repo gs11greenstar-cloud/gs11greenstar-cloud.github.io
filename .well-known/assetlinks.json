@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.gs11greenstar_cloud.twa",
+    "sha256_cert_fingerprints": [
+      "26:ED:E7:8F:FD:82:43:62:F4:98:F4:8B:A3:88:8D:97:AA:90:8E:9D:A7:C4:45:E8:3F:C4:41:6C:03:B1:F8:22"
+    ]
+  }
+}]
